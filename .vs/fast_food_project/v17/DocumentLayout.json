@@ -1,0 +1,428 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\bottle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\bottle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\chat.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\chat.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\chickenBurger.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\chickenBurger.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\mael.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\mael.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\mealBuilder.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\mealBuilder.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\orangeJuice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\orangeJuice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\vegBurger.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\vegBurger.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\wrapper.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\wrapper.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\ArrayList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\ArrayList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Bottle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\Bottle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Burger.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\Burger.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\chat.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\chat.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\ChickenBurger.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\ChickenBurger.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\ColdDrink.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\ColdDrink.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Collection.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\Collection.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Item.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\Item.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Meal.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\Meal.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\MealBuilder.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\MealBuilder.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\OrangeJuice.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\OrangeJuice.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\OrderedCollection.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\OrderedCollection.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Packing.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\Packing.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\VegBurger.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\VegBurger.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Wrapper.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B9F7BAA-326C-4696-A9C5-6E1F46E3CE5D}|fast_food_project\\fast_food_project.vcxproj|solutionrelative:fast_food_project\\Wrapper.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "mealBuilder.cpp",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\mealBuilder.cpp",
+              "RelativeDocumentMoniker": "fast_food_project\\mealBuilder.cpp",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\mealBuilder.cpp",
+              "RelativeToolTip": "fast_food_project\\mealBuilder.cpp",
+              "ViewState": "AgIAADQAAAAAAAAAAADwv1sAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-18T18:44:06.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "mael.cpp",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\mael.cpp",
+              "RelativeDocumentMoniker": "fast_food_project\\mael.cpp",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\mael.cpp",
+              "RelativeToolTip": "fast_food_project\\mael.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-18T14:35:04.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "chickenBurger.cpp",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\chickenBurger.cpp",
+              "RelativeDocumentMoniker": "fast_food_project\\chickenBurger.cpp",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\chickenBurger.cpp",
+              "RelativeToolTip": "fast_food_project\\chickenBurger.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-18T14:31:52.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "chat.cpp",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\chat.cpp",
+              "RelativeDocumentMoniker": "fast_food_project\\chat.cpp",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\chat.cpp",
+              "RelativeToolTip": "fast_food_project\\chat.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-18T14:33:48.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "bottle.cpp",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\bottle.cpp",
+              "RelativeDocumentMoniker": "fast_food_project\\bottle.cpp",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\bottle.cpp",
+              "RelativeToolTip": "fast_food_project\\bottle.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-18T14:27:08.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "orangeJuice.cpp",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\orangeJuice.cpp",
+              "RelativeDocumentMoniker": "fast_food_project\\orangeJuice.cpp",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\orangeJuice.cpp",
+              "RelativeToolTip": "fast_food_project\\orangeJuice.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-18T14:32:54.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Source.cpp",
+              "RelativeDocumentMoniker": "fast_food_project\\Source.cpp",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Source.cpp",
+              "RelativeToolTip": "fast_food_project\\Source.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-13T08:45:46.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "vegBurger.cpp",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\vegBurger.cpp",
+              "RelativeDocumentMoniker": "fast_food_project\\vegBurger.cpp",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\vegBurger.cpp",
+              "RelativeToolTip": "fast_food_project\\vegBurger.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-18T14:28:06.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "wrapper.cpp",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\wrapper.cpp",
+              "RelativeDocumentMoniker": "fast_food_project\\wrapper.cpp",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\wrapper.cpp",
+              "RelativeToolTip": "fast_food_project\\wrapper.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-18T14:25:59.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ArrayList.h",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\ArrayList.h",
+              "RelativeDocumentMoniker": "fast_food_project\\ArrayList.h",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\ArrayList.h",
+              "RelativeToolTip": "fast_food_project\\ArrayList.h",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAGMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-18T12:28:16.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Bottle.h",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Bottle.h",
+              "RelativeDocumentMoniker": "fast_food_project\\Bottle.h",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Bottle.h",
+              "RelativeToolTip": "fast_food_project\\Bottle.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-13T09:11:36.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Burger.h",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Burger.h",
+              "RelativeDocumentMoniker": "fast_food_project\\Burger.h",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Burger.h",
+              "RelativeToolTip": "fast_food_project\\Burger.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-13T09:16:30.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "chat.h",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\chat.h",
+              "RelativeDocumentMoniker": "fast_food_project\\chat.h",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\chat.h",
+              "RelativeToolTip": "fast_food_project\\chat.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-13T09:25:17.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ChickenBurger.h",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\ChickenBurger.h",
+              "RelativeDocumentMoniker": "fast_food_project\\ChickenBurger.h",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\ChickenBurger.h",
+              "RelativeToolTip": "fast_food_project\\ChickenBurger.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-13T09:22:57.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ColdDrink.h",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\ColdDrink.h",
+              "RelativeDocumentMoniker": "fast_food_project\\ColdDrink.h",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\ColdDrink.h",
+              "RelativeToolTip": "fast_food_project\\ColdDrink.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-13T09:20:39.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Collection.h",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Collection.h",
+              "RelativeDocumentMoniker": "fast_food_project\\Collection.h",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Collection.h",
+              "RelativeToolTip": "fast_food_project\\Collection.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-18T12:25:47.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Item.h",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Item.h",
+              "RelativeDocumentMoniker": "fast_food_project\\Item.h",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Item.h",
+              "RelativeToolTip": "fast_food_project\\Item.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-13T08:53:56.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Meal.h",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Meal.h",
+              "RelativeDocumentMoniker": "fast_food_project\\Meal.h",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Meal.h",
+              "RelativeToolTip": "fast_food_project\\Meal.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-13T08:46:02.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MealBuilder.h",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\MealBuilder.h",
+              "RelativeDocumentMoniker": "fast_food_project\\MealBuilder.h",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\MealBuilder.h",
+              "RelativeToolTip": "fast_food_project\\MealBuilder.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-13T08:50:11.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "OrangeJuice.h",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\OrangeJuice.h",
+              "RelativeDocumentMoniker": "fast_food_project\\OrangeJuice.h",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\OrangeJuice.h",
+              "RelativeToolTip": "fast_food_project\\OrangeJuice.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-13T09:23:40.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrderedCollection.h",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\OrderedCollection.h",
+              "RelativeDocumentMoniker": "fast_food_project\\OrderedCollection.h",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\OrderedCollection.h",
+              "RelativeToolTip": "fast_food_project\\OrderedCollection.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-18T12:27:13.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Packing.h",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Packing.h",
+              "RelativeDocumentMoniker": "fast_food_project\\Packing.h",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Packing.h",
+              "RelativeToolTip": "fast_food_project\\Packing.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-13T09:10:45.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "VegBurger.h",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\VegBurger.h",
+              "RelativeDocumentMoniker": "fast_food_project\\VegBurger.h",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\VegBurger.h",
+              "RelativeToolTip": "fast_food_project\\VegBurger.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-13T09:21:48.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Wrapper.h",
+              "DocumentMoniker": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Wrapper.h",
+              "RelativeDocumentMoniker": "fast_food_project\\Wrapper.h",
+              "ToolTip": "C:\\Users\\blefd\\source\\repos\\fast_food_project\\fast_food_project\\Wrapper.h",
+              "RelativeToolTip": "fast_food_project\\Wrapper.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-13T09:13:37.179Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
